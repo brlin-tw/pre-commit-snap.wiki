@@ -1,5 +1,5 @@
 ## Maintenance
-* [ ] [Link to ITP post]()
+* [x] [Link to ITP post](https://github.com/pre-commit/pre-commit/issues/1006)
 
 ## Intent to package: Snaps are universal Linux packages
 Dear maintainer(s), 
